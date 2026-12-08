@@ -26,11 +26,15 @@ end
 local palette
 if vim.o.background == "light" then
     palette = colorscheme.light
+    palette.visual_bg = "#accbf2"
+    palette.illuminated_word_bg = "#dedede"
     palette.search_fg = "#302710"
     palette.search_bg = "#ffe6a3"
     palette.cur_search_bg = "#ffc45c"
 else
     palette = colorscheme.dark
+    palette.visual_bg = palette.hilite_mid
+    palette.illuminated_word_bg = palette.overlay
     palette.search_fg = palette.tx
     palette.search_bg = "#4d4024"
     palette.cur_search_bg = "#755321"

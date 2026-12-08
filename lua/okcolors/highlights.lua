@@ -206,7 +206,7 @@ function M.get_highlight_groups()
             TabLineFill       = { bg = palette.surface },
             TabLineSel        = { fg = palette.tx, bg = palette.overlay, bold = true },
             Title             = { bold = true },
-            Visual            = { bg = palette.hilite_mid },
+            Visual            = { bg = palette.visual_bg },
             WarningMsg        = { fg = palette.red, bold = true },
             WildMenu          = { link = "IncSearch" },
             WinBar            = { link = "StatusLine" },
@@ -263,7 +263,7 @@ function M.get_highlight_groups()
             SpellRare  = { sp = palette.cyan, undercurl = true },
         },
         illuminate = {
-            IlluminatedWordText  = { bg = palette.overlay },
+            IlluminatedWordText  = { bg = palette.illuminated_word_bg },
             IlluminatedWordRead  = { link = "IlluminatedWordText" },
             IlluminatedWordWrite = { link = "IlluminatedWordText" },
         },
